@@ -1444,6 +1444,29 @@ body:has(#scare-phone-field[open]) .scare-phone-cue {
 <style>
 .toast{position:fixed;z-index:100;bottom:17px;left:50%;transform:translateX(-50%);width:max-content;max-width:90vw;border:1px solid #84699a;background:#f7f2fa;color:#553b6d;padding:12px 18px;box-shadow:0 5px 20px #0003;font-size:13px}
 </style>
+<style id="mobile-alignment">
+@media screen and (max-width:760px){
+  .site-layout>.listing-focus{
+    width:auto!important;max-width:none!important;margin-inline:10px!important;
+  }
+  .site-layout .listing-focus>.listing-title h1{margin:0!important}
+  .site-layout .listing-grid .details-grid>div{overflow-wrap:anywhere}
+  .site-layout .listing-grid>.recommend>.rec-row:last-child{border-bottom:0!important}
+  .site-layout .listing-grid .phone-button{min-height:44px!important;align-content:center}
+}
+@media screen and (max-width:760px){
+  .site-layout .listing-grid>.primary-column>.listing-photo[data-photo="0"]{
+    width:min(100%,326px)!important;
+  }
+  .site-layout .listing-grid>.primary-column>.gallery-under{
+    align-items:center!important;
+  }
+  .site-layout .listing-grid .seller-card .phone-button{
+    padding-inline:42px!important;
+  }
+  .scare-phone-cue{width:26px;height:20px;inset-inline-end:5px}
+}
+</style>
 </head>
 <body>
 <a href="#listing-main" class="skip-to-listing">Перейти к объявлению</a>

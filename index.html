@@ -144,6 +144,14 @@ button{cursor:pointer}
  .list-head select{max-width:118px;font-size:11px}
  .pricing strong{font-size:15px}
 }
+@media (max-width:760px){
+ .list-head{flex-wrap:wrap;gap:6px 12px}
+ .list-head label{margin-inline-start:auto}
+ .item{grid-template-columns:clamp(82px,26vw,112px) minmax(0,1fr);align-items:start}
+ .item>.thumb{grid-row:span 2}
+ .item>.body{overflow-wrap:anywhere}
+ .item>.pricing{justify-content:flex-start;column-gap:9px}
+}
 </style>
 </head>
 <body>
