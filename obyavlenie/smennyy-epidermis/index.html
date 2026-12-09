@@ -1441,6 +1441,9 @@ body:has(#scare-phone-field[open]) .scare-phone-cue {
 }
 #epidermis-runner { opacity:0; transform-origin:50% 20%; }
 </style>
+<style>
+.toast{position:fixed;z-index:100;bottom:17px;left:50%;transform:translateX(-50%);width:max-content;max-width:90vw;border:1px solid #84699a;background:#f7f2fa;color:#553b6d;padding:12px 18px;box-shadow:0 5px 20px #0003;font-size:13px}
+</style>
 </head>
 <body>
 <a href="#listing-main" class="skip-to-listing">Перейти к объявлению</a>
@@ -1474,7 +1477,7 @@ body:has(#scare-phone-field[open]) .scare-phone-cue {
     <aside class="side-column">
       <section class="seller-card"><h2><a href="#">Герман</a></h2><p>Частное лицо</p><p>Москва</p><a href="#" class="phone-button"><span aria-hidden="true">☎</span> Показать телефон<span class="scare-phone-cue" aria-hidden="true"></span></a><button type="button" class="message-button">Написать продавцу</button><div class="seller-extra">Другие объявления: <a href="#">6</a><br>На сайте с октября 2012 г.<br>Последний вход: давно</div><small>частное лицо, без гарантий</small></section><div class="warning-box"><strong>Советы по безопасности</strong>Осматривайте товар при встрече. Не переводите деньги заранее. Если товар смотрит в ответ — завершайте сделку без промедления.</div>
     </aside>
-    <section class="recommend"><h2>Похожие объявления</h2><div class="rec-row"><img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABcQERQRDhcUEhQaGBcbIjklIh8fIkYyNSk5UkhXVVFIUE5bZoNvW2F8Yk5QcptzfIeLkpSSWG2grJ+OqoOPko3/2wBDARgaGiIeIkMlJUONXlBejY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY3/wAARCABIAHADASIAAhEBAxEB/8QAGgAAAwEBAQEAAAAAAAAAAAAAAAMEAQIFBv/EACkQAAICAQQBAgYDAQAAAAAAAAABAgMRBBIhMRMiQRQjM0JRYSUyNIH/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAQID/8QAGREBAQEBAQEAAAAAAAAAAAAAAAEREjEh/9oADAMBAAIRAxEAPwAT3TY5IRX/AGY8wtYzYmSCJodvoxABBpjMYEGgJtujVHMhcdXGUcxAqQSJo6jMlFds26yyDxjgBuTGxEbm3hrA32AyH15ocIX+mQyTEV1IIkmp1PiwvycV3zsaQR6GDBULuWpGu+H5KGALjapdGTm0s4Yila+CdLZDp54TRVdZ5K3HDIYVThw0yUW0teRPBVa3KaWCbSVydscp4yXX+m7GPYsREl85pj8iE15ZcjMiq2TUdS+TuySSbyiHUWNaiWGcObkuySrhOst3W4TCm5xtijLK/cncsXRf7A9m6K2bovknUZPnJ6S0kpadWY4wJhWsFxlukvVON8co9iqzSamrOEmeFZHHA3TUy2NqTwIVZbXp4T4aE2RolwsHPwjm+W2a9NGPecmkV6NUxmk8MXr2t0sLkim3XLMeDm3VS+55IEW1OMNy7Eb5Y7ZR5t6eehSimMXSr2/O8mxC/wCvI5WTm6u7F6SS/uGF0yrPGBMopv8A6WFj6OvV/wAfGKX2nmQue5r9nUZS+GWOsEcZOMmzWuciucs8jtNqdleMkfk3cHL9Jnprl6a1ck8oXPVNvLZB5X0jltt9l6TD7rm+mRWWNv3Y5RynkfTVXOHXJNMR12JJrAxWYDw4mxN3plgdGKLl86RmMgBHRm0XNbXyAAVR1C8KghWz8gBNSR0kkdbc9gBFcygjFHnjgANI1pr3LdDKqFbdnswARL4RqZRVr2dM86/LkwASfUvj/9k=" width="120" height="90" alt="Мясорубка"><div><a href="#">Мясорубка для мяса</a><b>300 руб.</b></div></div><div class="rec-row"><img src="../../assets/television.jpg" width="120" height="90" alt="Телевизор"><div><a href="#">Телевизор (работает только СТС)</a><b>1 500 руб.</b></div></div><div class="rec-row"><img src="../../assets/jars.jpg" width="120" height="90" alt="Банки с воздухом"><div><a href="#">Банки с воздухом</a><b>50 руб.</b><small>Воздух 1998 года.</small></div></div><div class="rec-row"><img src="../../assets/head-photo.jpg" width="120" height="90" alt="Голова на кухонном столе"><div><a href="../prodam-golovu/">Продам голову. Б/у.</a><b>2 000 руб.</b></div></div></section>
+    <section class="recommend"><h2>Похожие объявления</h2><div class="rec-row"><img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABcQERQRDhcUEhQaGBcbIjklIh8fIkYyNSk5UkhXVVFIUE5bZoNvW2F8Yk5QcptzfIeLkpSSWG2grJ+OqoOPko3/2wBDARgaGiIeIkMlJUONXlBejY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY3/wAARCABIAHADASIAAhEBAxEB/8QAGgAAAwEBAQEAAAAAAAAAAAAAAAMEAQIFBv/EACkQAAICAQQBAgYDAQAAAAAAAAABAgMRBBIhMRMiQRQjM0JRYSUyNIH/xAAXAQEBAQEAAAAAAAAAAAAAAAAAAQID/8QAGREBAQEBAQEAAAAAAAAAAAAAAAEREjEh/9oADAMBAAIRAxEAPwAT3TY5IRX/AGY8wtYzYmSCJodvoxABBpjMYEGgJtujVHMhcdXGUcxAqQSJo6jMlFds26yyDxjgBuTGxEbm3hrA32AyH15ocIX+mQyTEV1IIkmp1PiwvycV3zsaQR6GDBULuWpGu+H5KGALjapdGTm0s4Yila+CdLZDp54TRVdZ5K3HDIYVThw0yUW0teRPBVa3KaWCbSVydscp4yXX+m7GPYsREl85pj8iE15ZcjMiq2TUdS+TuySSbyiHUWNaiWGcObkuySrhOst3W4TCm5xtijLK/cncsXRf7A9m6K2bovknUZPnJ6S0kpadWY4wJhWsFxlukvVON8co9iqzSamrOEmeFZHHA3TUy2NqTwIVZbXp4T4aE2RolwsHPwjm+W2a9NGPecmkV6NUxmk8MXr2t0sLkim3XLMeDm3VS+55IEW1OMNy7Eb5Y7ZR5t6eehSimMXSr2/O8mxC/wCvI5WTm6u7F6SS/uGF0yrPGBMopv8A6WFj6OvV/wAfGKX2nmQue5r9nUZS+GWOsEcZOMmzWuciucs8jtNqdleMkfk3cHL9Jnprl6a1ck8oXPVNvLZB5X0jltt9l6TD7rm+mRWWNv3Y5RynkfTVXOHXJNMR12JJrAxWYDw4mxN3plgdGKLl86RmMgBHRm0XNbXyAAVR1C8KghWz8gBNSR0kkdbc9gBFcygjFHnjgANI1pr3LdDKqFbdnswARL4RqZRVr2dM86/LkwASfUvj/9k=" width="120" height="90" alt="Мясорубка"><div><a href="#" class="expired">Мясорубка для мяса</a><b>300 руб.</b></div></div><div class="rec-row"><img src="../../assets/television.jpg" width="120" height="90" alt="Телевизор"><div><a href="#" class="expired">Телевизор (работает только СТС)</a><b>1 500 руб.</b></div></div><div class="rec-row"><img src="../../assets/jars.jpg" width="120" height="90" alt="Банки с воздухом"><div><a href="#" class="expired">Банки с воздухом</a><b>50 руб.</b><small>Воздух 1998 года.</small></div></div><div class="rec-row"><img src="../../assets/head-photo.jpg" width="120" height="90" alt="Голова на кухонном столе"><div><a href="../prodam-golovu/">Продам голову. Б/у.</a><b>2 000 руб.</b></div></div></section>
   </main>
   </section>
   <footer class="site-footer"><div class="footer-links"><a href="#">О сайте</a><a href="#">Помощь</a><a href="#">Правила размещения</a><a href="#">Обратная связь</a><a href="#">Реклама на сайте</a><a href="#">Мобильная версия</a></div><div>© КРОВИТО, 2012. Вымышленный пародийный сайт, не связан с Авито.</div></footer>
@@ -1486,8 +1489,22 @@ body:has(#scare-phone-field[open]) .scare-phone-cue {
   <p>Фото 1 из 2</p>
 </div>
 
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 <script>
 'use strict';
+const expiredNotice = document.getElementById('toast');
+for (const link of document.querySelectorAll('.recommend .expired')) {
+  link.addEventListener('click', event => {
+    event.preventDefault();
+    expiredNotice.textContent = 'Это объявление уже снято с публикации.';
+    expiredNotice.hidden = false;
+  });
+}
+document.addEventListener('click', event => {
+  if (!event.target.closest('.recommend .expired') && !expiredNotice.contains(event.target)) {
+    expiredNotice.hidden = true;
+  }
+});
 const menu = document.getElementById('menu-toggle');
 const panel = document.getElementById('mobile-menu-panel');
 const feedback = document.getElementById('search-feedback');
